@@ -1,11 +1,10 @@
+import NavBar from "./components/NavBar.tsx";
 
 function App() {
   return (
-    <>
-      <div>
-        Init commit
-      </div>
-    </>
+    <main>
+      <NavBar></NavBar>
+    </main>
   )
 }
 
